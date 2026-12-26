@@ -154,3 +154,7 @@ The headword-level mapping files in `lexicon_mapping/` were updated from `full_a
 ## Reference Attribution
 
 Extended Strong's reference lexicons (`000-TBESH` and `000-TBESG`) in `lexicon_mapping/TBESH_TBESG_downloaded_2026-11-18/` are from [STEPBible.org](https://www.stepbible.org/) and licensed under **CC BY**.
+
+## License
+
+<a href="https://github.com/accordbible/mapping-lexicons">AccordBible Lexicon Mapping Data</a> © 2027 by <a href="https://accordbible.org">AccordBible.org</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
